@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main id="calculator">
+        <input type="text" id="display" readonly placeholder="0">
+        
+        <div id="btns">
+            <button class="action-btn" data-key="c">AC</button>
+            <button class="action-btn" data-key="Backspace">DEL</button>
+            <button class="action-btn" data-key="%">%</button>
+            <button class="operator-btn" data-key="/">/</button>
+
+            <button data-key="7">7</button>
+            <button data-key="8">8</button>
+            <button data-key="9">9</button>
+            <button class="operator-btn" data-key="*">*</button>
+
+            <button data-key="4">4</button>
+            <button data-key="5">5</button>
+            <button data-key="6">6</button>
+            <button class="operator-btn" data-key="-">-</button>
+
+            <button data-key="1">1</button>
+            <button data-key="2">2</button>
+            <button data-key="3">3</button>
+            <button class="operator-btn" data-key="+">+</button>
+
+            <button class="double-span" data-key="0">0</button>
+            <button data-key=".">.</button>
+            <button class="operator-btn" data-key="=">=</button>
+        </div>
+    </main>   
+    <script src="./app.js"></script>
+</body>
+</html>
